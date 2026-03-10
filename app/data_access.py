@@ -22,7 +22,7 @@ class Data_Access:
         output_string = ''
         i = 0
         for item in data:
-            st = f'{i} - {item} \n'
+            st = f'{i} - {item}\n'
             output_string += st
             i += 1
         return output_string
