@@ -1,0 +1,7 @@
+.venv/
+venv/
+.env
+__pycache__/
+files_bin/
+*log
+.mypy_cache/
